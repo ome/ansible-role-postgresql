@@ -11,6 +11,13 @@ If you wish to use your distribution's packages then do not use this role.
 This role revokes default `PUBLIC` privileges from database and `public` schema for all supported versions of PostgreSQL.
 This is to be inline with the breaking change made in PostgreSQL 15.
 
+Requirements
+------------
+
+If you use `ansible-core`, install the PostgreSQL collection on the control node:
+
+    ansible-galaxy collection install community.postgresql
+
 Role Variables
 --------------
 
